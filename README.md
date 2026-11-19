@@ -6,7 +6,7 @@ The site presents Jeff's enterprise business applications leadership, Salesforce
 
 ## Local development
 
-The site matches the GitHub Pages runtime with Ruby 3.3.4, Jekyll 3.10.0, and `github-pages` 232.
+The site uses Jekyll 3.10.0 and `github-pages` 232. Local development uses Ruby 3.3.4, pinned in `.ruby-version`. The GitHub Actions workflow uses the latest Ruby 3.3 patch release available through `ruby/setup-ruby` on the hosted runner.
 
 ### macOS setup
 
@@ -68,7 +68,7 @@ bundle _2.5.11_ install
 bundle exec jekyll serve
 ```
 
-The `FilePermissionError` for `/Library/Ruby/Gems/2.6.0` is a diagnostic that the system Ruby is still active. Installing Bundler 2.4.22 into that system Ruby would not fix this project because the site requires Ruby 3.3.4.
+The `FilePermissionError` for `/Library/Ruby/Gems/2.6.0` indicates that the system Ruby is still active. Select the project's Ruby 3.3.4 through rbenv and install Bundler into that Ruby environment.
 
 Run the same checks used by continuous integration:
 
