@@ -3,7 +3,7 @@ title: SalesPyForce
 summary: An MIT-licensed Python SDK that makes Salesforce REST API integrations easier to build, reuse, and maintain.
 description: SalesPyForce is Jeff Shurtliff's open-source Python SDK for Salesforce REST API integrations.
 type: open-source
-featured: true
+featured: false
 order: 10
 technologies:
   - Python
