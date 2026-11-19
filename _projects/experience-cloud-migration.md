@@ -3,7 +3,7 @@ title: Community Migration to Salesforce Experience Cloud
 summary: Replaced a third-party community platform with Salesforce Experience Cloud, saving approximately $130,000 annually.
 description: A confidentiality-safe case study in Salesforce Experience Cloud migration, platform consolidation, and cost reduction.
 type: case-study
-featured: true
+featured: false
 order: 40
 technologies:
   - Salesforce Experience Cloud
