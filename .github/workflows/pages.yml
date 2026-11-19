@@ -24,7 +24,8 @@ jobs:
       - name: Set up Ruby
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: "3.3.4"
+          # New Ubuntu runner images may only provide the latest patch in each Ruby series.
+          ruby-version: "3.3"
           bundler-cache: true
 
       - name: Configure GitHub Pages
